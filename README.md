@@ -151,6 +151,4 @@ RepoAsk is designed for local development and analysis of public GitHub reposito
 
 Contributions are welcome. For a change, include a concise description of the behavior, the steps used to verify it, and any configuration changes needed to run it locally.
 
-## License
 
-No license is currently included in this repository. Contact the repository owner for permission before redistributing or reusing the project.
