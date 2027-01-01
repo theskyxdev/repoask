@@ -147,8 +147,6 @@ npm run build
 
 RepoAsk is designed for local development and analysis of public GitHub repositories. The API includes a basic in-memory request rate limit and security response headers; these are useful development safeguards, not a substitute for production deployment controls. Configure secrets, allowed origins, persistence, resource limits, and authentication appropriately before exposing an instance publicly.
 
-## Contributing
 
-Contributions are welcome. For a change, include a concise description of the behavior, the steps used to verify it, and any configuration changes needed to run it locally.
 
 
